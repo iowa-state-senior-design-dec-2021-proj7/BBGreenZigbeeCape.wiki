@@ -1,4 +1,4 @@
-- [Home](https://github.com/iowa-state-senior-design-dec-2021-proj7/BBGreenZigbeeCape/wiki/Home)
+#[Home](https://github.com/iowa-state-senior-design-dec-2021-proj7/BBGreenZigbeeCape/wiki/Home)
 
 - [Getting Started](https://github.com/iowa-state-senior-design-dec-2021-proj7/BBGreenZigbeeCape/wiki/Getting-Started)
     - [Section 1 - Setup](https://github.com/iowa-state-senior-design-dec-2021-proj7/BBGreenZigbeeCape/wiki/Getting-Started#1---setup)
