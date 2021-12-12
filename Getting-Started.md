@@ -111,7 +111,7 @@ your BeagleBone following TI’s Upgrade instructions provided at
 and copy the files from the `firmware/BeagleBone` GitHub directory on the project repository into
 the new folder on the BeagleBone. After this, inside the `app` directory, run the file
 `main.js`.
-### 3.2 - (Optional) Setup web server / IoT Endpoint
+### 3.3 - (Optional) Setup web server / IoT Endpoint
 At this point, the BeagleBone Green is setup to get data over UART4 from the Zigbee cape, and the following steps are to set up our projects demo.
 
 In order to view the data that is being captured by the BeagleBone, you’re likely
