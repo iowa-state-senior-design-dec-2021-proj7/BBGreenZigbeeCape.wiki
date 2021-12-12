@@ -1,6 +1,6 @@
-#[Home](https://github.com/iowa-state-senior-design-dec-2021-proj7/BBGreenZigbeeCape/wiki/Home)
+[Home](https://github.com/iowa-state-senior-design-dec-2021-proj7/BBGreenZigbeeCape/wiki/Home)
 
-- [Getting Started](https://github.com/iowa-state-senior-design-dec-2021-proj7/BBGreenZigbeeCape/wiki/Getting-Started)
+[Getting Started](https://github.com/iowa-state-senior-design-dec-2021-proj7/BBGreenZigbeeCape/wiki/Getting-Started)
     - [Section 1 - Setup](https://github.com/iowa-state-senior-design-dec-2021-proj7/BBGreenZigbeeCape/wiki/Getting-Started#1---setup)
         - [Section 1.1 - Acquire the Hardware](https://github.com/iowa-state-senior-design-dec-2021-proj7/BBGreenZigbeeCape/wiki/Getting-Started#11---acquire-the-hardware)
         - [Section 1.2 - Install the Development Environments](https://github.com/iowa-state-senior-design-dec-2021-proj7/BBGreenZigbeeCape/wiki/Getting-Started#12---install-the-development-environments)
